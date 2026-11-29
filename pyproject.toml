@@ -45,7 +45,7 @@ setuptools = ">=84.0.0"
 cython = ">3.2.5"
 
 [build-system]
-requires = ["hatchling"]
+requires = ["hatchling"] # daha modern
 build-backend = "hatchling.build"
 
 [project.urls]
