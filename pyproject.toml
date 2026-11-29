@@ -45,7 +45,8 @@ setuptools = ">=84.0.0"
 cython = ">3.2.5"
 
 [build-system]
-requires = ["setuptools>=84.0.0"]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
 
 [project.urls]
 Homepage = "https://github.com/WhiteSymmetry/oresme/"
