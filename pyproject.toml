@@ -28,6 +28,14 @@ dependencies = ["numpy", "matplotlib"]
 [project.optional-dependencies]
 test = ["pytest", "pytest-cov", "pytest-mock", "ruff", "numpy", "matplotlib"]
 
+[package.build-dependencies]
+setuptools = ">=84.0.0"
+cython = ">=3.0.0"
+
+[tool.pixi.package.build-dependencies]
+setuptools = ">=84.0.0"
+cython = ">=3.0.0"
+
 [tool.setuptools.packages.find]
 where = ["."]
 
