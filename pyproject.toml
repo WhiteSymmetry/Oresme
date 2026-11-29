@@ -1,5 +1,27 @@
 # pyproject.toml
 
+[project]
+name = "oresme"
+version = "0.2.2"
+dynamic = ["keywords", "maintainers"]
+license = "AGPL-3.0-or-later"  # SPDX ID
+authors = [
+  { name="Mehmet Keçeci", email="enfo@tuta.io" },
+]
+description = "Oresme numbers refer to the sums related to the harmonic series"
+readme = "README.md"
+requires-python = ">=3.11"
+
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Visualization",
+]
+
+dependencies = ["numpy", "matplotlib"]
+
+
 [tool.poetry]
 name = "oresme"
 version = "0.2.2"
