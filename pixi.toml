@@ -1,13 +1,13 @@
 [workspace]
 name = "oresme"
-version = "0.2.1"
+version = "0.2.2"
 preview = ["pixi-build"]
 channels = ["https://prefix.dev/bilgi", "pypi", "https://prefix.dev/conda-forge", "https://conda.modular.com/max-nightly", "conda-forge", "https://repo.prefix.dev/modular-community"]
 platforms = ["linux-64", "win-64", "osx-64"]
 
 [package]
 name = "oresme"
-version = "0.2.1"
+version = "0.2.2"
 license = "AGPL-3.0-or-later"
 
 [dependencies]
