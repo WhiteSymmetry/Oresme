@@ -1,49 +1,30 @@
 # pyproject.toml
 
+[tool.poetry]
+name = "oresme"
+version = "0.2.2"
+description = "A module for generating Oresme numbers (harmonic series partial sums)"
+authors = [
+    { name="Mehmet Keçeci", email="enfo@tuta.io" },
+]
+maintainers = [
+    {name="Mehmet Keçeci", email="enfo@tuta.io"}
+]
+license = "AGPL-3.0-or-later"
+readme = {file = "README.md", content-type = "text/markdown"}
+
+[tool.poetry.dependencies]
+python = ">3.11"
+numpy = ">=2.4.6"
+matplotlib = ">3.10.0"
+
+[tool.poetry.group.build.dependencies]
+setuptools = ">=84.0.0"
+cython = ">3.2.5"
+
 [build-system]
 requires = ["setuptools>=84.0.0"]
 build-backend = "setuptools.build_meta"
-
-[project]
-name = "oresme"
-version = "0.2.2"
-dynamic = ["keywords", "maintainers"]
-license = "AGPL-3.0-or-later"  # SPDX ID
-authors = [
-  { name="Mehmet Keçeci", email="enfo@tuta.io" },
-]
-description = "Oresme numbers refer to the sums related to the harmonic series"
-readme = "README.md"
-requires-python = ">=3.11"
-
-classifiers = [
-    "Programming Language :: Python :: 3",
-    "Operating System :: OS Independent",
-    "Intended Audience :: Science/Research",
-    "Topic :: Scientific/Engineering :: Visualization",
-]
-
-dependencies = ["numpy", "matplotlib"]
-
-[project.optional-dependencies]
-test = ["pytest", "pytest-cov", "pytest-mock", "ruff", "numpy", "matplotlib"]
-
-[package.build-dependencies]
-setuptools = ">=84.0.0"
-cython = ">=3.0.0"
-
-[tool.pixi.package.build-dependencies]
-setuptools = ">=84.0.0"
-cython = ">=3.0.0"
-
-[tool.setuptools.packages.find]
-where = ["."]
-
-[dependency-groups]
-build = [
-    "setuptools (>=84.0.0)",
-    "cython (>=3.2.5)"
-]
 
 [project.urls]
 Homepage = "https://github.com/WhiteSymmetry/oresme/"
